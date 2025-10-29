@@ -6,7 +6,7 @@ Fix Consulting LTDA, sociedade limitada com sede em Rua Emílio Cornelsen, 398, 
 
 O presente Acordo de Confidencialidade (“Acordo”) tem por objeto proteger as informações confidenciais trocadas entre as partes, no contexto de negociações comerciais, consultoria empresarial, tecnológica ou de desenvolvimento de software, bem como eventuais parcerias e projetos conjuntos.
 
-3. Definição de Informação Confidencial
+2. Definição de Informação Confidencial
 
 Para fins deste Acordo, entende-se por “Informações Confidenciais” toda e qualquer informação, em formato escrito, eletrônico, verbal ou de qualquer outra natureza, revelada pela Parte Reveladora à Parte Receptora, incluindo, mas não se limitando a:
 
